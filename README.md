@@ -14,16 +14,7 @@ Group assignment: LEX (flex) specifications. Each question lives in its own fold
 
 Open the README inside each folder for the explanation, sample input and output, and run instructions for that question.
 
-## Repository structure
 
-```
-.
-├── q1_i/         # Q1(i)  word count and total size
-├── q1_ii/        # Q1(ii) abc -> ABC replacement
-├── q2/           # Q2     verb recognizer
-├── .gitignore
-└── README.md     # this file (overview)
-```
 
 ## Requirements
 
@@ -60,27 +51,3 @@ gcc lex.yy.c -o <name>
 ```
 
 Type your input and press **Ctrl+D** to finish (Linux, macOS, WSL). On Windows `cmd` use **Ctrl+Z**, then Enter. The exact file and program names are in each folder's README.
-
-## Team and contributions
-
-| Member | Contribution |
-|--------|--------------|
-| Josphat Munene | Q1(i) |
-| Victor Nduati | Q1(ii) |
-| _Name 3_ | Q2 |
-| _Name 4_ | Testing and screenshots |
-| Daniel Bundi | Main README |
-| _Name 6_ | `.gitignore` and final check |
-
-## Contributing (for team members)
-
-```bash
-git pull origin main
-git checkout -b your-branch-name
-# make your changes
-git add <your files>
-git commit -m "Short, clear message"
-git push -u origin your-branch-name
-```
-
-Then open a pull request on GitHub and merge it with a **merge commit** so every individual commit stays visible in the history. Do not commit generated files such as `lex.yy.c` or compiled executables.
